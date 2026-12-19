@@ -123,7 +123,7 @@ export default function Navbar() {
       {open ? (
         <div
           id="mobile-menu"
-          className="menu-in fixed inset-x-0 top-[4.25rem] bottom-0 z-40 overflow-y-auto bg-ink text-cream lg:hidden"
+          className="menu-in absolute inset-x-0 top-full z-40 h-[calc(100dvh-4.25rem)] overflow-y-auto bg-ink text-cream lg:hidden"
         >
           <div className="page-pad mx-auto flex min-h-full w-full max-w-7xl flex-col py-8 pb-[max(2rem,env(safe-area-inset-bottom))]">
             <ul className="divide-y divide-line-dark border-y border-line-dark">
